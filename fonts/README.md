@@ -13,6 +13,7 @@ they are also on the website: <https://anissl93.github.io/personal-infra/#fonts>
 | `fuzzy-bubbles/` | Fuzzy Bubbles | Emacs variable-pitch, Obsidian | [Google Fonts](https://fonts.google.com/specimen/Fuzzy+Bubbles) | OFL 1.1 |
 | `fizzy-bubbles-code/` | Fizzy Bubbles Code | Latin monospace (`font-preset bubble`) | [googlefonts/fuzzy-bubbles](https://github.com/googlefonts/fuzzy-bubbles), built by [AnissL93/fizzy-bubbles-code](https://github.com/AnissL93/fizzy-bubbles-code) | OFL 1.1 |
 | `typicons/` | typicons | dwm status bar icons | [stephenhutchings/typicons.font](https://github.com/stephenhutchings/typicons.font) | OFL 1.1 |
+| `mononoki-nerd-font/` | Mononoki Nerd Font Mono | Latin monospace everywhere (`font-preset mononoki`) | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) (from [madmalik/mononoki](https://github.com/madmalik/mononoki)) | OFL 1.1 |
 | `symbols-nerd-font/` | Symbols Nerd Font Mono | dwm tag and app icons | [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | MIT |
 | `zcool-kuaile/` | ZCOOL KuaiLe | Obsidian Chinese fallback | [Google Fonts](https://fonts.google.com/specimen/ZCOOL+KuaiLe) | OFL 1.1 |
 | `ma-shan-zheng/` | Ma Shan Zheng | Obsidian Chinese fallback | [Google Fonts](https://fonts.google.com/specimen/Ma+Shan+Zheng) | OFL 1.1 |
